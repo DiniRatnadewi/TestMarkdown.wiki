@@ -15,6 +15,10 @@ software ini dibuat untuk meringankan beban manusia
 
 ### System Requirements
 
-Komponen|Versi
----------------
-PHP     | 7.1
+Komponen | versi |
+--- | --- |
+PHP | 7.1 |
+NodeJS | 12.0 |
+MariaDB | 8.0
+
+>  Versi PHP boleh lebih tinggi
